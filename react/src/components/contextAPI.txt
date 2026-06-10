@@ -1,0 +1,49 @@
+context api:
+
+parent A
+    \
+    child B
+        \
+        grandchild C
+            \
+            great grandchild D
+
+
+prop drilling 
+communicating btw A-D  need to pass through B and C (problem)
+
+-------------------
+
+storing values in a central location 
+all components can access
+
+create the context
+create the contextprovider
+use usecontext to access the context
+
+task
+create one component:
+products:
+display list of products name and price
+add button add to cart
+user clicks -> inside card product name should be displayed and its price and teh total price
+
+
+
+cleaner function:
+products....
+
+Mac
+100000
+
+iphone
+150000
+
+samsung galaxy 
+200000
+add to cart : under all products
+
+
+add to cart : array
+
+same page total price and all items in cart
