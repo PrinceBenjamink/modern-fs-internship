@@ -1,0 +1,15 @@
+dynamic routes:
+users/1 
+users/2
+users/3
+
+
+can be achieved by using [ ]
+users/[username]/blogs/[id]
+any part of the route between 2 forward slash is called segment
+segments:
+users
+prince
+blogs
+101
+eg users/prince/blogs/101

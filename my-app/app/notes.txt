@@ -1,0 +1,14 @@
+context api:
+
+parent A
+    \
+    child B
+        \
+        grandchild C
+            \
+            great grandchild D
+
+
+prop drilling 
+communicating btw A-D  need to pass through B and C (problem)
+
